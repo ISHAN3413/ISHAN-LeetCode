@@ -1479,4 +1479,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ISHAN3413/ISHAN-LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Heuristic Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/ISHAN3413/ISHAN-LeetCode/tree/master/0773-sliding-puzzle) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/ISHAN3413/ISHAN-LeetCode/tree/master/0773-sliding-puzzle) |
+## A* Search
+|  |
+| ------- |
+| [0773-sliding-puzzle](https://github.com/ISHAN3413/ISHAN-LeetCode/tree/master/0773-sliding-puzzle) |
 <!---LeetCode Topics End-->
